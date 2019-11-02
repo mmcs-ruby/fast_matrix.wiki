@@ -8,3 +8,4 @@
 * [Algebra](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra)
 
 **Vector**
+* [Algebra](https://github.com/mmcs-ruby/fast_matrix/wiki/Vector-Algebra)
