@@ -19,3 +19,11 @@ Standard Ruby | ? | Where | Differences
  `::unit` | ✔️ |  Ruby |
  `::vstack`   | ✔️ |  Ruby |
  `::zero` | ✔️ |  Ruby |
+
+### Algebra
+
+Standard Ruby | ? | Where | Differences
+:-------------------: | - | ----- | ----
+`#+`  | ✔️ |  C | Faster.
+`#*`  | ✔️ |  C | Faster.
+`#determinant`  | ✔️ |  C | Faster.
