@@ -4,4 +4,4 @@
 * [Comparison with standard](https://github.com/mmcs-ruby/fast_matrix/wiki/Compatibility-with-standard-Ruby-matrix)
 
 **Matrix**
-* [Methods](https://github.com/mmcs-ruby/fast_matrix/wiki/Methods)
+* [Algebra](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra)
