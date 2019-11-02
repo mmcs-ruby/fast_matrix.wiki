@@ -83,5 +83,5 @@ m.determinant
 # => 45
 ```
 
-## eql?
+## eql?()
 Returns true if and only if the two matrices contain equal elements.
