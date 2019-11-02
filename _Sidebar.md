@@ -6,3 +6,5 @@
 **Matrix**
 * [Constructors](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Constructors)
 * [Algebra](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra)
+
+**Vector**
