@@ -93,7 +93,7 @@ Standard Ruby | ? | Where | Differences
 `#symmetric?` |✔️| C |
 `#unitary?` | | |
 `#upper_triangular?` | | |
-`#zero?` | | |
+`#zero?` |✔️| C |
 
 ### Сomplex numbers
 Standard Ruby | ? | Where | Differences
