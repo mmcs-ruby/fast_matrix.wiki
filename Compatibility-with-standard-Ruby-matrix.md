@@ -42,7 +42,7 @@ Standard Ruby | ? | Where | Differences
 `#eigensystem` |❌| |
 `#entrywise_product` |❌| |
 `#hadamard_product` |✔️| C |
-`#first_minor` |❌| |
+`#first_minor` |✔️| C |
 `#inv` |❌| |
 `#inverse` |❌| |
 `#laplace_expansion` |❌| |
