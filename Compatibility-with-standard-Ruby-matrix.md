@@ -115,7 +115,7 @@ Standard Ruby | ? | Where | Differences
 `#to_s` |✔️|Ruby|
 `#collect` |✔️|Ruby|
 `#collect!` |❌| |
-`#column` |❌| |
+`#column` |✔️| C |
 `#column_vectors` |❌| |
 `#combine` |❌| |
 `#each` |✔️|Ruby|
@@ -127,6 +127,6 @@ Standard Ruby | ? | Where | Differences
 `#row_count` |✔️|Ruby|
 `#row_size` |✔️|Ruby|
 `#row_vectors` |❌| |
-`#row` |❌| |
+`#row` |✔️| C |
 `#to_a` |❌| |
 `#to_matrix` |❌| |
