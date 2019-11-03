@@ -11,13 +11,13 @@ Standard Ruby | ? | Where | Differences
 `::combine`  | ✔️ |  Ruby |
  `::diagonal` | ✔️ |  Ruby |
  `::empty`    | ✔️ |  Ruby | So empty matrices don\'t supported, just raised `NotSupportedError`
- `::hstack`   | ✔️ |  Ruby |
+ `::hstack`   | ✔️ |  C |
  `::identity` | ✔️ |  Ruby |
  `::row_vector`   | ✔️ |  Ruby |
  `::rows` | ✔️ |  Ruby | `copy = true` does\'t supported, raised `NotSupportedError`
- `::scalar`   | ✔️ |  Ruby |
+ `::scalar`   | ✔️ |  C |
  `::unit` | ✔️ |  Ruby |
- `::vstack`   | ✔️ |  Ruby |
+ `::vstack`   | ✔️ |  C |
  `::zero` | ✔️ |  Ruby |
 
 ### Algebra
@@ -29,7 +29,7 @@ Standard Ruby | ? | Where | Differences
 `#+` |✔️|C|
 `#+@` |✔️|C|
 `#-` |✔️|C|
-`#-@` |❌| |
+`#-@` |✔️|С|
 `#/` |❌| |
 `#adjugate` |❌| |
 `#cofactor` |❌| |
@@ -53,7 +53,7 @@ Standard Ruby | ? | Where | Differences
 `#t` |✔️|С|
 `#transpose` |✔️|С|
 `#tr` |❌| |
-`#trace` |❌| |
+`#trace` |✔️|С |
 `#round` |❌| |
 
 
