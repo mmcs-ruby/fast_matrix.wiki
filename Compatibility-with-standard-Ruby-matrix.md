@@ -78,8 +78,8 @@ Standard Ruby | ? | Where | Differences
 ### Predicates
 Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
-`#antisymmetric?` | | |
-`#diagonal?` | | |
+`#antisymmetric?` |✔️| C |
+`#diagonal?` |✔️| C |
 `#empty?` | | | Always false
 `#hermitian?` | | |
 `#lower_triangular?` | | |
@@ -90,7 +90,7 @@ Standard Ruby | ? | Where | Differences
 `#singular?` | | |
 `#skew_symmetric?` | | |
 `#square?` | | |
-`#symmetric?` | | |
+`#symmetric?` |✔️| C |
 `#unitary?` | | |
 `#upper_triangular?` | | |
 `#zero?` | | |
