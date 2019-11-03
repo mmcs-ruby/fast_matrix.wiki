@@ -32,7 +32,7 @@ Standard Ruby | ? | Where | Differences
 `#-@` |✔️|С|
 `#/` |❌| |
 `#adjugate` |❌| |
-`#cofactor` |❌| |
+`#cofactor` |✔️| C |
 `#cofactor_expansion` |❌| |
 `#conj` |❌| |
 `#conjugate` |❌| |
