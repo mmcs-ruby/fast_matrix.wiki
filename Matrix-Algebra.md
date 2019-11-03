@@ -64,3 +64,11 @@ m = Matrix[[1, 2, 3], [4, 5, 6], [7, 8, 9], [0, 1, 2]]
 m.first_minore(2, 2)
 # => Matrix[[1, 2], [4, 5], [0, 1]]
 ```
+
+# cofactor(row, column)
+Returns the (row, column) cofactor which is obtained by multiplying the first minor by (-1)**(row + column).
+```ruby
+m = Matrix.diagonal(9, 5, -3, 4)
+m.cofactor(1, 1)
+# => -108
+```
