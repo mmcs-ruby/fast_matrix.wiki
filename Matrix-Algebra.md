@@ -56,3 +56,11 @@ m = Matrix[[7,6], [3,9]]
 m.determinant
 # => 45
 ```
+
+# first_minore(row, column)
+Returns the submatrix obtained by deleting the specified row and column.
+```ruby
+m = Matrix[[1, 2, 3], [4, 5, 6], [7, 8, 9], [0, 1, 2]]
+m.first_minore(2, 2)
+# => Matrix[[1, 2], [4, 5], [0, 1]]
+```
