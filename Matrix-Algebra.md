@@ -85,3 +85,6 @@ m = Matrix[
 m.rank
 # => 3
 ```
+
+# round(ndigits = 0)
+Returns a matrix with entries rounded to the given precision (see Float#round).
