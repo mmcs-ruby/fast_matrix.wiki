@@ -72,3 +72,16 @@ m = Matrix.diagonal(9, 5, -3, 4)
 m.cofactor(1, 1)
 # => -108
 ```
+
+# rank()
+Returns the rank of the matrix. Can give erroneous results because to lack of accuracy.
+```ruby
+m = Matrix[
+  [1, 2, 3, 4, 5],
+  [1, 2, 3, 5, 5],
+  [0, 0, 0, 5, 0],
+  [2, 2, 2, 2, 2]
+]
+m.rank
+# => 3
+```
