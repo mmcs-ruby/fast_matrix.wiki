@@ -54,7 +54,7 @@ Standard Ruby | ? | Where | Differences
 `#transpose` |✔️| С |
 `#tr` |❌| |
 `#trace` |✔️| С |
-`#round` |❌| |
+`#round` |✔️| C |
 
 
 ### Comparators
