@@ -49,11 +49,11 @@ Standard Ruby | ? | Where | Differences
 `#lup` |❌| |
 `#lup_decomposition` |❌| |
 `#minor` |❌| |
-`#rank` |❌| |
-`#t` |✔️|С|
-`#transpose` |✔️|С|
+`#rank` |✔️| C |
+`#t` |✔️| С |
+`#transpose` |✔️| С |
 `#tr` |❌| |
-`#trace` |✔️|С |
+`#trace` |✔️| С |
 `#round` |❌| |
 
 
