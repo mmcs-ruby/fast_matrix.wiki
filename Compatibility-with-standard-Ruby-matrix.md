@@ -61,7 +61,7 @@ Standard Ruby | ? | Where | Differences
 
 Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
-`#==` |✔️|Ruby| Asymmetric with standart matrix [(Issue#9)](https://github.com/mmcs-ruby/fast_matrix/issues/9)
+`#==` |✔️|Ruby| [Asymmetric with standart matrix](https://github.com/mmcs-ruby/fast_matrix/issues/9) ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/mmcs-ruby/fast_matrix/9)
 `#eql?` |️✔️|C|
 
 ### Index operations
