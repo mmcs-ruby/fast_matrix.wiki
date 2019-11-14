@@ -3,7 +3,7 @@
 * [Home](https://github.com/mmcs-ruby/fast_matrix/wiki)
 * [Comparison with standard](https://github.com/mmcs-ruby/fast_matrix/wiki/Compatibility-with-standard-Ruby-matrix)
 
-**Matrix**
+**[Matrix](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-methods)**
 * [Constructors](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Constructors)
 * [Algebra](https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra)
 
