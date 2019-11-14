@@ -82,17 +82,17 @@ Standard Ruby | ? | Where | Differences
 `#diagonal?` |✔️| C |
 `#empty?` | | | Always false
 `#hermitian?` | | |
-`#lower_triangular?` | | |
+`#lower_triangular?` |✔️| C |
+`#upper_triangular?` |✔️| С |
 `#normal?` | | |
-`#orthogonal?` | | |
-`#permutation?` | | |
+`#orthogonal?` |✔️| C |
+`#permutation?` |✔️| С |
 `#regular?` | | |
 `#singular?` | | |
 `#skew_symmetric?` | | |
 `#square?` | | |
 `#symmetric?` |✔️| C |
 `#unitary?` | | |
-`#upper_triangular?` | | |
 `#zero?` |✔️| C |
 
 ### Сomplex numbers
