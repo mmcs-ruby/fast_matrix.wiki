@@ -98,12 +98,12 @@ Standard Ruby | ? | Where | Differences
 ### Сomplex numbers
 Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
-`#imag` |❌| |
-`#imaginary` |❌| |
-`#real` |❌| |
-`#real?` |❌| |
-`#rect` |❌| |
-`#rectangular` |❌| |
+`#imag` |✔️| Ruby |
+`#imaginary` |✔️| Ruby | just for compatibility with standard matrix
+`#real` |✔️| Ruby | just for compatibility with standard matrix
+`#real?` |✔️| Ruby | just for compatibility with standard matrix
+`#rect` |✔️| Ruby | just for compatibility with standard matrix
+`#rectangular` |✔️| Ruby | just for compatibility with standard matrix
 
 
 ### TODO SORT
