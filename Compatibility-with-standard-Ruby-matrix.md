@@ -25,34 +25,34 @@ Standard Ruby | ? | Where | Differences
 Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
 `#*` |✔️|C|
-`#**` |❌| |
+`#**` |✔️| C |
 `#+` |✔️|C|
 `#+@` |✔️|C|
 `#-` |✔️|C|
 `#-@` |✔️|С|
-`#/` |❌| |
+`#/` |✔️| C |
 `#adjugate` |✔️| C |
 `#cofactor` |✔️| C |
-`#cofactor_expansion` |❌| |
-`#conj` |❌| |
-`#conjugate` |❌| |
+`#cofactor_expansion` |✔️| C |
+`#conj` |✔️| Ruby |
+`#conjugate` |✔️| Ruby |
 `#det` |✔️|С|
 `#determinant` |✔️|С|
 `#eigen` |❌| |
 `#eigensystem` |❌| |
-`#entrywise_product` |❌| |
+`#entrywise_product` |✔️| C |
 `#hadamard_product` |✔️| C |
 `#first_minor` |✔️| C |
-`#inv` |❌| |
-`#inverse` |❌| |
-`#laplace_expansion` |❌| |
+`#inv` |✔️| C |
+`#inverse` |✔️| C |
+`#laplace_expansion` |✔️| C |
 `#lup` |❌| |
 `#lup_decomposition` |❌| |
 `#minor` |❌| |
 `#rank` |✔️| C |
 `#t` |✔️| С |
 `#transpose` |✔️| С |
-`#tr` |❌| |
+`#tr` |✔️| C |
 `#trace` |✔️| С |
 `#round` |✔️| C |
 
@@ -129,4 +129,4 @@ Standard Ruby | ? | Where | Differences
 `#row_vectors` |❌| |
 `#row` |✔️| C |
 `#to_a` |❌| |
-`#to_matrix` |❌| |
+`#to_matrix` |✔️| Ruby |
