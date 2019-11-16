@@ -34,8 +34,6 @@ Standard Ruby | ? | Where | Differences
 `#adjugate` |✔️| C |
 `#cofactor` |✔️| C |
 `#cofactor_expansion` |✔️| C |
-`#conj` |✔️| Ruby |
-`#conjugate` |✔️| Ruby |
 `#det` |✔️|С|
 `#determinant` |✔️|С|
 `#eigen` |❌| |
@@ -55,6 +53,8 @@ Standard Ruby | ? | Where | Differences
 `#tr` |✔️| C |
 `#trace` |✔️| С |
 `#round` |✔️| C |
+`#conj` |✔️| Ruby | Just for compatibility with standard matrix
+`#conjugate` |✔️| Ruby | Just for compatibility with standard matrix
 `#imag` |✔️| Ruby | Just for compatibility with standard matrix
 `#imaginary` |✔️| Ruby | Just for compatibility with standard matrix
 `#real` |✔️| Ruby | Just for compatibility with standard matrix
