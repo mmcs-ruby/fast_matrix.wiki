@@ -96,6 +96,9 @@ m.determinant
 # => 45
 ```
 
+# det()
+Alias for: *determinant*.
+
 # laplace_expansion(row: nil, column: nil)
 Equivalent to the *determinant* method. Implemented just for compatibility with standard matrix.
 
@@ -106,7 +109,7 @@ Alias for: *laplace_expansion*.
 Returns the matrix unchanged. Implemented just for compatibility with standard matrix.
 
 # conj()
-Alias for: conjugate.
+Alias for: *conjugate*.
 
 # hadamard_product(other)
 Hadamard product.
