@@ -80,19 +80,19 @@ Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
 `#antisymmetric?` |✔️| C |
 `#diagonal?` |✔️| C |
-`#empty?` | | | Always false
-`#hermitian?` | | |
+`#empty?` |❌| | Always false
+`#hermitian?` |❌| |
 `#lower_triangular?` |✔️| C |
 `#upper_triangular?` |✔️| С |
-`#normal?` | | |
+`#normal?` |❌| |
 `#orthogonal?` |✔️| C |
 `#permutation?` |✔️| С |
-`#regular?` | | |
-`#singular?` | | |
-`#skew_symmetric?` | | |
-`#square?` | | |
+`#regular?` |❌| |
+`#singular?` |❌| |
+`#skew_symmetric?` |❌| |
+`#square?` |❌| |
 `#symmetric?` |✔️| C |
-`#unitary?` | | |
+`#unitary?` |❌| |
 `#zero?` |✔️| C |
 
 ### Сomplex numbers
