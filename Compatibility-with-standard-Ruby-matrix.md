@@ -55,6 +55,11 @@ Standard Ruby | ? | Where | Differences
 `#tr` |✔️| C |
 `#trace` |✔️| С |
 `#round` |✔️| C |
+`#imag` |✔️| Ruby | Just for compatibility with standard matrix
+`#imaginary` |✔️| Ruby | Just for compatibility with standard matrix
+`#real` |✔️| Ruby | Just for compatibility with standard matrix
+`#rect` |✔️| Ruby | Just for compatibility with standard matrix
+`#rectangular` |✔️| Ruby | Just for compatibility with standard matrix
 
 
 ### Comparators
@@ -94,17 +99,7 @@ Standard Ruby | ? | Where | Differences
 `#symmetric?` |✔️| C |
 `#unitary?` |❌| |
 `#zero?` |✔️| C |
-
-### Сomplex numbers
-Standard Ruby | ? | Where | Differences
-:-----------: | - | ----- | ----
-`#imag` |✔️| Ruby | Just for compatibility with standard matrix
-`#imaginary` |✔️| Ruby | Just for compatibility with standard matrix
-`#real` |✔️| Ruby | Just for compatibility with standard matrix
 `#real?` |✔️| Ruby | Just for compatibility with standard matrix
-`#rect` |✔️| Ruby | Just for compatibility with standard matrix
-`#rectangular` |✔️| Ruby | Just for compatibility with standard matrix
-
 
 ### TODO SORT
 
