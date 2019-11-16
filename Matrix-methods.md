@@ -275,5 +275,43 @@
         <td>Alias for: rect</td>
     </tr>
 
+
+<tr><th colspan="5" style="text-align:center">Comparators</th></tr>
+    <tr>
+        <td>
+            <a>
+            <code>#eql?</code></a></td>
+        <td>Checking matrices for equality</td>
+    </tr>
+    <tr>
+        <td>
+            <a>
+            <code>#==</code></a></td>
+        <td>Checking matrices for equality</td>
+    </tr>
+    <tr>
+        <td>
+            <a>
+            <code>#>=</code></a></td>
+        <td>Check for greater than or equa</td>
+    </tr>
+    <tr>
+        <td>
+            <a>
+            <code>#<=</code></a></td>
+        <td>Check for less than or equa</td>
+    </tr>
+    <tr>
+        <td>
+            <a>
+            <code>#></code></a></td>
+        <td>Check for greater</td>
+    </tr>
+    <tr>
+        <td>
+            <a>
+            <code>#<</code></a></td>
+        <td>Check for less</td>
+    </tr>
 </table>
 
