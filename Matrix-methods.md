@@ -279,37 +279,37 @@
 <tr><th colspan="5" style="text-align:center">Comparators</th></tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#eqlother">
             <code>#eql?</code></a></td>
         <td>Checking matrices for equality</td>
     </tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#value">
             <code>#==</code></a></td>
         <td>Checking matrices for equality</td>
     </tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#other">
             <code>#>=</code></a></td>
         <td>Check for greater than or equa</td>
     </tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#other-1">
             <code>#<=</code></a></td>
         <td>Check for less than or equa</td>
     </tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#other-2">
             <code>#></code></a></td>
         <td>Check for greater</td>
     </tr>
     <tr>
         <td>
-            <a>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Comparators#other-3">
             <code>#<</code></a></td>
         <td>Check for less</td>
     </tr>
