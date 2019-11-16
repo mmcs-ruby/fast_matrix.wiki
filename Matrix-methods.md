@@ -81,134 +81,199 @@
   </tr>
 
 
-  <tr><th colspan="5" style="text-align:center">Algebra</th></tr>
-  <tr>
-    <td><a><code>#*</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#**</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#+</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#+@</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#-</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#-@</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#/</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#adjugate</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#abs</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#cofactor</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#cofactor_expansion</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#conjugate</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#conj</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#determinant</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#det</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#entrywise_product</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#hadamard_product</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#first_minor</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#inverse</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#inv</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#laplace_expansion</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#rank</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#transpose</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#t</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#trace</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#tr</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#round</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#imag</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#imaginary</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#real</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#rect</code></a></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a><code>#rectangular</code></a></td>
-    <td></td>
-  </tr>
+<tr><th colspan="5" style="text-align:center">Algebra</th></tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#m">
+            <code>#*</code></a></td>
+        <td>Matrix multiplication</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#other">
+            <code>#**</code></a></td>
+        <td>Matrix exponentiation</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#m-1">
+            <code>#+</code></a></td>
+        <td>Matrix addition</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#">
+            <code>#+@</code></a></td>
+        <td>Unary plus</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#-m">
+            <code>#-</code></a></td>
+        <td>Matrix subtraction</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#-">
+            <code>#-@</code></a></td>
+        <td>Unary minus</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#other-1">
+            <code>#/</code></a></td>
+        <td>Matrix division (multiplication by the inverse)</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#adjugate">
+            <code>#adjugate</code></a></td>
+        <td>Returns the adjugate of the matrix.</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#abs">
+            <code>#abs</code></a></td>
+        <td>Absolute value of each element.</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#cofactorrow-column">
+            <code>#cofactor</code></a></td>
+        <td>Multiplying the first minor by (-1)**(row + column)</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#determinant">
+            <code>#determinant</code></a></td>
+        <td>Determinant of the matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#det">
+            <code>#det</code></a></td>
+        <td>Alias for: determinant</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#laplace_expansionrow-nil-column-nil">
+            <code>#laplace_expansion</code></a></td>
+        <td>Equivalent to the determinant method</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#cofactor_expansionrow-nil-column-nil">
+            <code>#cofactor_expansion</code></a></td>
+        <td>Alias for: laplace_expansion</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#conjugate">
+            <code>#conjugate</code></a></td>
+        <td>Returns the matrix unchanged</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#conj">
+            <code>#conj</code></a></td>
+        <td>Alias for: conjugate</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#hadamard_productother">
+            <code>#hadamard_product</code></a></td>
+        <td>Hadamard product</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#entrywise_productother">
+            <code>#entrywise_product</code></a></td>
+        <td>Alias for: hadamard_product</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#first_minorerow-column">
+            <code>#first_minor</code></a></td>
+        <td>Deletes given row and column</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#inverse">
+            <code>#inverse</code></a></td>
+        <td>Returns the inverse of the matrix.</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#inv">
+            <code>#inv</code></a></td>
+        <td>Alias for: inverse</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#rank">
+            <code>#rank</code></a></td>
+        <td>Returns the rank of the matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#roundndigits--0">
+            <code>#round</code></a></td>
+        <td>Rounds each element</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#transpose">
+            <code>#transpose</code></a></td>
+        <td>Creates a new matrix by transposing</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#t">
+            <code>#t</code></a></td>
+        <td>Alias for: transpose</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#trace">
+            <code>#trace</code></a></td>
+        <td>Sum of diagonal elements</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#tr">
+            <code>#tr</code></a></td>
+        <td>Alias for: trace</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#imaginary">
+            <code>#imaginary</code></a></td>
+        <td>Returns a zero-matrix of the same size</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#imag">
+            <code>#imag</code></a></td>
+        <td>Alias for: imaginary</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#real">
+            <code>#real</code></a></td>
+        <td>Returns the matrix unchanged</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#rect">
+            <code>#rect</code></a></td>
+        <td>Returns the real and imaginary parts of the matrix.</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#rectangular">
+            <code>#rectangular</code></a></td>
+        <td>Alias for: rect</td>
+    </tr>
+
 </table>
 
