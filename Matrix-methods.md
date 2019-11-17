@@ -317,103 +317,103 @@
 <tr><th colspan="5" style="text-align:center">Predicates</th></tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#antisymmetric">
             <code>#antisymmetric?</code></a></td>
         <td>Checks the matrix for antisymmetry</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#diagonal">
             <code>#diagonal?</code></a></td>
         <td>Checks the diagonality of the matrix</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#empty">
             <code>#empty?</code></a></td>
         <td>Check the matrix for emptiness</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#hermitian">
             <code>#hermitian?</code></a></td>
         <td>Alias for: symmetric?</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#lower_triangular">
             <code>#lower_triangular?</code></a></td>
         <td>Check the matrix for lower triangularity</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#upper_triangular">
             <code>#upper_triangular?</code></a></td>
         <td>Check the matrix for upper triangularity</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#normal">
             <code>#normal?</code></a></td>
         <td>Checking the normality of the matrix</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#orthogonal">
             <code>#orthogonal?</code></a></td>
         <td>Checking the matrix for orthogonality</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#permutation">
             <code>#permutation?</code></a></td>
         <td>Checks if the matrix is a permutation matrix</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#regular">
             <code>#regular?</code></a></td>
         <td>Checking whether the matrix is regular</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#singular">
             <code>#singular?</code></a></td>
         <td>Checking whether the matrix is singular</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#skew_symmetric">
             <code>#skew_symmetric?</code></a></td>
         <td>Alias for: antisymmetric?</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#square">
             <code>#square?</code></a></td>
         <td>Check if the matrix is square</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#symmetric">
             <code>#symmetric?</code></a></td>
         <td>Check if the matrix is symmetric</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#unitary">
             <code>#unitary?</code></a></td>
         <td>Check if the matrix is unitary</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#zero">
             <code>#zero?</code></a></td>
         <td>Check if the matrix is zero-matrix</td>
     </tr>
     <tr>
         <td>
-            <a href = "">
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Predicates#real">
             <code>#real?</code></a></td>
         <td>Always return true</td>
     </tr>
