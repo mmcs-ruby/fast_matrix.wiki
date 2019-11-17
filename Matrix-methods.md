@@ -313,5 +313,109 @@
             <code>#<</code></a></td>
         <td>Check for less</td>
     </tr>
+    
+<tr><th colspan="5" style="text-align:center">Predicates</th></tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#antisymmetric?</code></a></td>
+        <td>Checks the matrix for antisymmetry</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#diagonal?</code></a></td>
+        <td>Checks the diagonality of the matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#empty?</code></a></td>
+        <td>Check the matrix for emptiness</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#hermitian?</code></a></td>
+        <td>Alias for: symmetric?</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#lower_triangular?</code></a></td>
+        <td>Check the matrix for lower triangularity</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#upper_triangular?</code></a></td>
+        <td>Check the matrix for upper triangularity</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#normal?</code></a></td>
+        <td>Checking the normality of the matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#orthogonal?</code></a></td>
+        <td>Checking the matrix for orthogonality</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#permutation?</code></a></td>
+        <td>Checks if the matrix is a permutation matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#regular?</code></a></td>
+        <td>Checking whether the matrix is regular</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#singular?</code></a></td>
+        <td>Checking whether the matrix is singular</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#skew_symmetric?</code></a></td>
+        <td>Alias for: antisymmetric?</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#square?</code></a></td>
+        <td>Check if the matrix is square</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#symmetric?</code></a></td>
+        <td>Check if the matrix is symmetric</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#unitary?</code></a></td>
+        <td>Check if the matrix is unitary</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#zero?</code></a></td>
+        <td>Check if the matrix is zero-matrix</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "">
+            <code>#real?</code></a></td>
+        <td>Always return true</td>
+    </tr>
 </table>
 
