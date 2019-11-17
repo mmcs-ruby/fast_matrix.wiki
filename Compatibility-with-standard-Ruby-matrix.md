@@ -85,19 +85,19 @@ Standard Ruby | ? | Where | Differences
 :-----------: | - | ----- | ----
 `#antisymmetric?` |✔️| C |
 `#diagonal?` |✔️| C |
-`#empty?` |❌| | Always false
-`#hermitian?` |❌| |
+`#empty?` |✔️| Ruby | Always false
+`#hermitian?` |✔️| Ruby |
 `#lower_triangular?` |✔️| C |
 `#upper_triangular?` |✔️| С |
-`#normal?` |❌| |
+`#normal?` |✔️| C|
 `#orthogonal?` |✔️| C |
 `#permutation?` |✔️| С |
-`#regular?` |❌| |
-`#singular?` |❌| |
-`#skew_symmetric?` |❌| |
-`#square?` |❌| |
+`#regular?` |✔️| Ruby |
+`#singular?` |✔️| Ruby |
+`#skew_symmetric?` |✔️| C |
+`#square?` |✔️| Ruby |
 `#symmetric?` |✔️| C |
-`#unitary?` |❌| |
+`#unitary?` |✔️| C |
 `#zero?` |✔️| C |
 `#real?` |✔️| Ruby | Just for compatibility with standard matrix
 
