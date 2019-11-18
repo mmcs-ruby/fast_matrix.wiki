@@ -106,6 +106,11 @@
             <code>#+@</code></a></td>
         <td>Unary plus</td>
     </tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#addm">
+            <code>#add!</code></a></td>
+        <td>Addition with a given matrix</td>
+    </tr>
     <tr>
         <td>
             <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#-m">
@@ -117,6 +122,12 @@
             <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#-">
             <code>#-@</code></a></td>
         <td>Unary minus</td>
+    </tr>
+    <tr>
+        <td>
+            <a href = "https://github.com/mmcs-ruby/fast_matrix/wiki/Matrix-Algebra#subm">
+            <code>#sub!</code></a></td>
+        <td>Subtraction from a given matrix.</td>
     </tr>
     <tr>
         <td>
