@@ -115,7 +115,7 @@ Standard Ruby | ? | Where | Differences
 `#combine` |❌| |
 `#each` |✔️|Ruby|
 `#each_with_index` |✔️|Ruby|
-`#freeze` |❌| |
+`#freeze` |✔️| C |
 `#hash` |❌| |
 `#map` |❌| |
 `#map!` |❌| |
