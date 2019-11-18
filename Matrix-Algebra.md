@@ -38,6 +38,15 @@ m = Matrix[[1, 2, 3], [4, -5, 6]]
 # => Matrix[[1, 2, 3], [4, -5, 6]]
 ```
 
+# add!(m)
+Addition with a given matrix.
+```ruby
+m = Matrix[[1, 2], [3, 4]]
+m.add!(Matrix[[1, 1], [1, 1]])
+m
+# => Matrix[[2, 3], [4, 5]]
+```
+
 # -(m)
 Matrix subtraction.
 ```ruby
@@ -53,6 +62,15 @@ Unary minus. Returns a matrix, replacing the sign of each element with the oppos
 m = Matrix[[1, 2, 3], [4, -5, 6]]
 -m
 # => Matrix[[-1, -2, -3], [-4, 5, -6]]
+```
+
+# sub!(m)
+Subtraction from a given matrix.
+```ruby
+m = Matrix[[1, 2], [3, 4]]
+m.sub!(Matrix[[1, 1], [1, 1]])
+m
+# => Matrix[[0, 1], [2, 3]]
 ```
 
 # /(other)
