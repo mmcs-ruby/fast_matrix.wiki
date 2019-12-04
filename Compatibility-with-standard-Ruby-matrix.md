@@ -44,8 +44,8 @@ Standard Ruby | ? | Where | Differences
 `#inv` |✔️| C |
 `#inverse` |✔️| C |
 `#laplace_expansion` |✔️| C |
-`#lup` |❌| |
-`#lup_decomposition` |❌| |
+`#lup` |✔️| |
+`#lup_decomposition` |✔️| |
 `#minor` |❌| |
 `#rank` |✔️| C |
 `#t` |✔️| С |
