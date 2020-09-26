@@ -3,7 +3,7 @@
 Standard Ruby | ? | Where | Differences
 :-------------------: | - | ----- | ----
 `::new`  | ✔️ |  C | Public. Create matrix with bad random values. Fast.
-`::build`    | ✔️ |  Ruby | [Don\'t support usage as `Enumerable`](https://github.com/mmcs-ruby/fast_matrix/issues/17#issue-514137648). If block wont given, then raised `NotSupportedError`
+`::build`    | ✔️ |  Ruby | [Don\'t support usage as `Enumerable`](https://github.com/mmcs-ruby/fast_matrix/issues/17#issue-514137648) ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/mmcs-ruby/fast_matrix/17). If block wont given, then raised `NotSupportedError`
 `::I`    | ✔️ |  Ruby |
 ` ::[]`   | ✔️ |  Ruby |
 `::column_vector`    | ✔️ |  Ruby |
